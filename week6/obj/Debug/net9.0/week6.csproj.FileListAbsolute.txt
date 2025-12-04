@@ -1,0 +1,14 @@
+/Users/selu/RiderProjects/week6/week6/bin/Debug/net9.0/week6
+/Users/selu/RiderProjects/week6/week6/bin/Debug/net9.0/week6.deps.json
+/Users/selu/RiderProjects/week6/week6/bin/Debug/net9.0/week6.runtimeconfig.json
+/Users/selu/RiderProjects/week6/week6/bin/Debug/net9.0/week6.dll
+/Users/selu/RiderProjects/week6/week6/bin/Debug/net9.0/week6.pdb
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.AssemblyInfoInputs.cache
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.AssemblyInfo.cs
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.csproj.CoreCompileInputs.cache
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.dll
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/refint/week6.dll
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.pdb
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/week6.genruntimeconfig.cache
+/Users/selu/RiderProjects/week6/week6/obj/Debug/net9.0/ref/week6.dll
